@@ -1,0 +1,18 @@
+WEEK 05 - ACTUAL RUN SUMMARY
+Seed: 42
+Shopping dataset: 30 rows x 2 features
+Classification: Iris, StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+            model  accuracy_mean  accuracy_std  macro_f1_mean  macro_f1_std                cv
+    Decision Tree       0.960000      0.024944       0.959832      0.025080 Stratified 5-fold
+    Random Forest       0.946667      0.026667       0.946432      0.026785 Stratified 5-fold
+         AdaBoost       0.960000      0.038873       0.959798      0.039040 Stratified 5-fold
+Gradient Boosting       0.953333      0.033993       0.953115      0.034139 Stratified 5-fold
+Clustering:
+             method                               parameters  clusters  noise_points  silhouette
+            K-means n_clusters=3, n_init=20, random_state=42         3             0    0.725738
+Hierarchical (Ward)                             n_clusters=3         3             0    0.725738
+      DBSCAN (base)                  eps=0.55, min_samples=4         3             2    0.834638
+ DBSCAN (variation)                  eps=0.75, min_samples=4         3             2    0.834638
+Best mean CV accuracy: AdaBoost (0.960)
+DBSCAN noise count eps=0.55: 2
+DBSCAN noise count eps=0.75: 2

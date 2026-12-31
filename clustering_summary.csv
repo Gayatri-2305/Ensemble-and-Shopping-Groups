@@ -1,0 +1,5 @@
+method,parameters,clusters,noise_points,silhouette
+K-means,"n_clusters=3, n_init=20, random_state=42",3,0,0.7257377676506207
+Hierarchical (Ward),n_clusters=3,3,0,0.7257377676506207
+DBSCAN (base),"eps=0.55, min_samples=4",3,2,0.8346380821232904
+DBSCAN (variation),"eps=0.75, min_samples=4",3,2,0.8346380821232904

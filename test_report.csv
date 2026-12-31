@@ -1,0 +1,7 @@
+case_id,input,expected_behavior,actual_behavior,result
+T01,"Generate shopping data with seed=42, n=30, 2 features",Exactly 30 rows and two numeric feature columns,30 rows; 2 feature columns,PASS
+T02,K-means n_clusters=3,One cluster label per input row; exactly 3 labels,30 labels; 3 distinct labels,PASS
+T03,"DBSCAN eps=0.55, min_samples=4",One label per row; noise count reported,30 labels; 2 noise points,PASS
+T04,PCA n_components=2 on scaled 2-feature data,"Output shape is (30, 2)","PCA shape=(30, 2)",PASS
+T05,Stratified 5-fold CV on iris,"Four models have finite mean accuracy in [0,1]","Accuracy means=[0.96, 0.947, 0.96, 0.953]",PASS
+T06,DBSCAN parameter variation eps 0.55 -> 0.75,Record noise count for both settings and observe whether it changes,Noise: 2 -> 2,PASS
