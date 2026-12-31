@@ -18,13 +18,13 @@ The shopping rows are synthetic, not real customer records. Cluster IDs are arbi
 ## Environment setup (Windows / VS Code)
 
 
-3. Create a virtual environment:
+1. Create a virtual environment:
 
    ```powershell
    py -m venv .venv
    ```
 
-4. Activate it in PowerShell:
+2. Activate it in PowerShell:
 
    ```powershell
    .\.venv\Scripts\Activate.ps1
@@ -36,7 +36,7 @@ The shopping rows are synthetic, not real customer records. Cluster IDs are arbi
    .venv\Scripts\activate.bat
    ```
 
-5. Install dependencies:
+3. Install dependencies:
 
    ```powershell
    python -m pip install --upgrade pip
